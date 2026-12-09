@@ -337,7 +337,9 @@
       "uefaC": "UEFA C Coaching Diploma",
       "fifa": "FIFA Diploma in Football Medicine",
       "barcaStrength": "Strength Training — Barça Innovation Hub",
-      "rayo": "Rayo Vallecano U23 | Strength & Conditioning Coach"
+      "rayo": "Rayo Vallecano U23 | Strength & Conditioning Coach",
+      "rayoRole": "U23 S&C Coach",
+      "rayoTraining": "Taking notes during a training session"
     }
   },
   "education": {

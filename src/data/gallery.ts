@@ -73,6 +73,7 @@ const video = (file: string, featured = false): GalleryItem => ({
 export const galleryItems: GalleryItem[] = [
   // Coaching — Rayo Vallecano
   { id: "rayo-main", type: "image", category: "rayoVallecano", src: `${RAYO}/Rayo Vallecano de Madrid.jpeg`, caption: "rayo", tall: true, featured: true },
+  { id: "rayo-training", type: "image", category: "rayoVallecano", src: `${RAYO}/Rayo Vallecano de Madrid training.jpeg`, role: "rayoRole", caption: "rayoTraining", tall: true, featured: true },
 
   // Coaching — CDE Fuenlabrada Atlantis
   { id: "fuen-main", type: "image", category: "fuenlabradaAtlantis", src: `${FUEN}/academy-head-coach-sc-coach.jpeg`, caption: "fuenlabrada", tall: true },

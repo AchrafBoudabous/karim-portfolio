@@ -337,7 +337,9 @@
       "uefaC": "Diplôme d'Entraîneur UEFA C",
       "fifa": "Diplôme FIFA en Médecine du Football",
       "barcaStrength": "Entraînement de Force — Barça Innovation Hub",
-      "rayo": "Rayo Vallecano U23 | Préparateur Physique"
+      "rayo": "Rayo Vallecano U23 | Préparateur Physique",
+      "rayoRole": "Préparateur Physique U23",
+      "rayoTraining": "Prise de notes pendant une séance d'entraînement"
     }
   },
   "education": {
